@@ -17,3 +17,15 @@ A name, a title and Montreal in line art.
 A print that never gets past 99%.
 
 ![Door sign with a filament spool, a nozzle and a progress bar at 99%](door-sign/photos/door-sign.jpg)
+
+## [Boxing door sign](door-sign-boxing/)
+
+A championship belt that says "no knocking".
+
+![Boxing door sign shaped like a championship belt, with two red gloves](door-sign-boxing/photos/door-sign.jpg)
+
+## [Ticket door sign](door-sign-ticket/)
+
+A VIP concert ticket with a vinyl record.
+
+![Door sign shaped like a VIP concert ticket, with a vinyl record](door-sign-ticket/photos/door-sign.jpg)
