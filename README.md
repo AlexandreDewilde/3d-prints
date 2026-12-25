@@ -12,7 +12,7 @@ Lightboxes, neon signs, plaques and small objects for 3D printing. Each folder h
 
 **Villa-Maria**
 
-[<img src="lightboxes/metro-signs/photos/villa-maria.jpg" width="700" alt="Villa-Maria sign">](lightboxes/metro-signs/#villa-maria)
+[<img src="lightboxes/metro-signs/photos/villa-maria-lit.jpg" width="700" alt="Villa-Maria sign, lit from the inside">](lightboxes/metro-signs/#villa-maria)
 
 **Laurier**
 

@@ -23,6 +23,8 @@ The cover adds 2 mm to the depth.
 
 ## Villa-Maria
 
+![Villa-Maria sign, lit from the inside by an LED strip](photos/villa-maria-lit.jpg)
+
 ![Villa-Maria sign](photos/villa-maria.jpg)
 
 | File | Colours | Time | PLA |
