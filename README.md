@@ -44,3 +44,7 @@ Lightboxes, neon signs, plaques and small objects for 3D printing. Each folder h
 [<img src="objects/banff-relief-map/photos/relief-map.jpg" width="600" alt="Relief map of the Banff mountains, with white summits, blue lakes and four numbered red markers">](objects/banff-relief-map/)
 
 [Banff relief map](objects/banff-relief-map/)
+
+[<img src="objects/montreal-city-map/photos/city-map.jpg" width="600" alt="Relief map of central Montreal with white buildings, green parks, a blue river and the red Formula 1 circuit">](objects/montreal-city-map/)
+
+[Montreal city map](objects/montreal-city-map/)
