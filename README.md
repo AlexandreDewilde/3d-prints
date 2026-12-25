@@ -33,9 +33,14 @@ Lightboxes, neon signs, plaques and small objects for 3D printing. Each folder h
 | | |
 |:---:|:---:|
 | [<img src="plaques/victoire-plaque/photos/plaque.jpg" width="400" alt="Montréal Victoire relief plaque on its stand">](plaques/victoire-plaque/)<br>[Montréal Victoire plaque](plaques/victoire-plaque/) | [<img src="plaques/desk-nameplate/photos/nameplate.jpg" width="400" alt="Desk nameplate with the Montreal skyline in line art">](plaques/desk-nameplate/)<br>[Desk nameplate](plaques/desk-nameplate/)<br><br>[<img src="plaques/door-sign/photos/door-sign.jpg" width="400" alt="Door sign with a filament spool, a nozzle and a progress bar at 99%">](plaques/door-sign/)<br>[Door sign](plaques/door-sign/) |
+| [<img src="plaques/door-sign-boxing/photos/door-sign.jpg" width="400" alt="Boxing door sign shaped like a championship belt, with two red gloves">](plaques/door-sign-boxing/)<br>[Boxing door sign](plaques/door-sign-boxing/) | [<img src="plaques/door-sign-ticket/photos/door-sign.jpg" width="400" alt="Door sign shaped like a VIP concert ticket, with a vinyl record">](plaques/door-sign-ticket/)<br>[Ticket door sign](plaques/door-sign-ticket/) |
 
 ## [Objects](objects/)
 
 [<img src="objects/rem-train/photos/rem.jpg" width="600" alt="Two miniature REM train cars, side view">](objects/rem-train/)
 
 [Miniature REM train](objects/rem-train/)
+
+[<img src="objects/banff-relief-map/photos/relief-map.jpg" width="600" alt="Relief map of the Banff mountains, with white summits, blue lakes and four numbered red markers">](objects/banff-relief-map/)
+
+[Banff relief map](objects/banff-relief-map/)
